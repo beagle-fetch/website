@@ -1,0 +1,6 @@
+{
+  "name": "Beagle Networks",
+  "description": "Zero-downtime live event, broadcast IP, and enterprise network engineering powered by Appear media processing, Peplink SpeedFusion SD-WAN, and Beagle Fetch ST 2110-to-STB delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
